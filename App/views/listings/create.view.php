@@ -20,7 +20,7 @@
         <input
           type="text"
           name="title"
-          value="<?= e($listing['title']) ?? '' ?>"
+          value="<?= e($listing['title'] ?? '') ?>"
           placeholder="Job Title"
           class="w-full px-4 py-2 border rounded focus:outline-none" />
       </div>
@@ -28,13 +28,13 @@
         <textarea
           name="description"
           placeholder="Job Description"
-          class="w-full px-4 py-2 border rounded focus:outline-none"><?= e($listing['description']) ?? '' ?></textarea>
+          class="w-full px-4 py-2 border rounded focus:outline-none"><?= e($listing['description'] ?? '') ?></textarea>
       </div>
       <div class="mb-4">
         <input
           type="text"
           name="salary"
-          value="<?= e($listing['salary']) ?? '' ?>"
+          value="<?= e($listing['salary'] ?? '') ?>"
           placeholder="Annual Salary"
           class="w-full px-4 py-2 border rounded focus:outline-none" />
       </div>
@@ -42,7 +42,7 @@
         <input
           type="text"
           name="requirements"
-          value="<?= e($listing['requirements']) ?? '' ?>"
+          value="<?= e($listing['requirements'] ?? '') ?>"
           placeholder="Requirements"
           class="w-full px-4 py-2 border rounded focus:outline-none" />
       </div>
@@ -50,7 +50,7 @@
         <input
           type="text"
           name="benefits"
-          value="<?= e($listing['benefits']) ?? '' ?>"
+          value="<?= e($listing['benefits'] ?? '') ?>"
           placeholder="Benefits"
           class="w-full px-4 py-2 border rounded focus:outline-none" />
       </div>
@@ -58,7 +58,7 @@
         <input
           type="text"
           name="tags"
-          value="<?= e($listing['tags']) ?? '' ?>"
+          value="<?= e($listing['tags'] ?? '') ?>"
           placeholder="Tags"
           class="w-full px-4 py-2 border rounded focus:outline-none" />
       </div>
@@ -69,7 +69,7 @@
         <input
           type="text"
           name="company"
-          value="<?= e($listing['company']) ?? '' ?>"
+          value="<?= e($listing['company'] ?? '') ?>"
           placeholder="Company Name"
           class="w-full px-4 py-2 border rounded focus:outline-none" />
       </div>
@@ -77,7 +77,7 @@
         <input
           type="text"
           name="address"
-          value="<?= e($listing['address']) ?? '' ?>"
+          value="<?= e($listing['address'] ?? '') ?>"
           placeholder="Address"
           class="w-full px-4 py-2 border rounded focus:outline-none" />
       </div>
@@ -85,7 +85,7 @@
         <input
           type="text"
           name="city"
-          value="<?= e($listing['city']) ?? '' ?>"
+          value="<?= e($listing['city'] ?? '') ?>"
           placeholder="City"
           class="w-full px-4 py-2 border rounded focus:outline-none" />
       </div>
@@ -93,7 +93,7 @@
         <input
           type="text"
           name="state"
-          value="<?= e($listing['state']) ?? '' ?>"
+          value="<?= e($listing['state'] ?? '') ?>"
           placeholder="State"
           class="w-full px-4 py-2 border rounded focus:outline-none" />
       </div>
@@ -101,7 +101,7 @@
         <input
           type="text"
           name="phone"
-          value="<?= e($listing['phone']) ?? '' ?>"
+          value="<?= e($listing['phone'] ?? '') ?>"
           placeholder="Phone"
           class="w-full px-4 py-2 border rounded focus:outline-none" />
       </div>
@@ -109,7 +109,7 @@
         <input
           type="email"
           name="email"
-          value="<?= e($listing['email']) ?? '' ?>"
+          value="<?= e($listing['email'] ?? '') ?>"
           placeholder="Email Address For Applications"
           class="w-full px-4 py-2 border rounded focus:outline-none" />
       </div>

@@ -11,7 +11,7 @@
       <?php if (Session::has('user')) : ?>
         <div class="flex justify-between items-center gap-4">
           <div>
-            Welcome <?= Session::get('user')['name'] ?>
+            Welcome <?= e(Session::get('user')['name']) ?>
           </div>
           <form method="POST" action="/auth/logout">
             <button type="submit" class="text-white inline hover:underline">Logout</button>

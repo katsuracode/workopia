@@ -79,7 +79,7 @@ class ListingController {
 
     $newListingData['user_id'] = Session::get('user')['id'];
 
-    $newListingData = array_map('sanitize', $newListingData);
+    //$newListingData = array_map('sanitize', $newListingData);
 
     $requiredFields = ['title', 'description', 'email', 'city', 'state'];
 

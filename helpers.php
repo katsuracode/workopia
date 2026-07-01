@@ -70,8 +70,9 @@ function inspect($value) {
  */
 function inspectAndDie($value) {
   echo '<pre>';
-  die(print_r($value));
+  var_dump($value);
   echo '</pre>';
+  die;
 }
 
 /**
@@ -103,4 +104,14 @@ function sanitize($dirty) {
 function redirect($url) {
   header("Location: {$url}");
   exit;
+}
+
+/**
+ * HTML escape for security reason
+ *
+ * @param string $value
+ * @return string
+ */
+function e($value) {
+  return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8');
 }

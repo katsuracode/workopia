@@ -223,7 +223,7 @@ class ListingController {
     $allowedFields = ['title', 'description', 'salary', 'tags', 'company', 'address', 'city', 'state', 'phone', 'email', 'requirements', 'benefits'];
 
     $updateValues = array_intersect_key($_POST, array_flip($allowedFields));
-    $updateValues = array_map('sanitize', $updateValues);
+    //$updateValues = array_map('sanitize', $updateValues);
 
     $requiredFields = ['title', 'description', 'email', 'city', 'state'];
 

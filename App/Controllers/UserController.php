@@ -71,8 +71,8 @@ class UserController {
           'email' => $email,
           'city' => $city,
           'state' => $state,
-          'password' => $password,
-          'passwordConfirmation' => $passwordConfirmation
+          'password' => '',
+          'passwordConfirmation' => ''
         ]
       ]);
       exit;
